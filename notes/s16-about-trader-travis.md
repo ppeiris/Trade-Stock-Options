@@ -1,6 +1,6 @@
 # Section 16: About Trader Travis; His History, His Philosophies & What His Mentors Taught Him
 
-**Lectures 114–123** · 10 lectures · Previous: Section 15 · [Back to README](../README.md) · Next: [Section 17: Option Profit Hall of Fame](s17-hall-of-fame.md)
+**Lectures 114–123** · 10 lectures · Previous: [Section 15: Course Bonuses](s15-course-bonuses.md) · [Back to README](../README.md) · Next: [Section 17: Option Profit Hall of Fame](s17-hall-of-fame.md)
 
 > Study summary of the lecture transcripts, the "My Story – From Failure to Success" PDF (Lecture 115), and the MarketClub Special Report (Lecture 123). Educational notes only, not investment advice. Return figures are the instructor's own examples and claims, not promises.
 
