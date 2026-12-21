@@ -32,8 +32,8 @@ flowchart TD
 
     classDef done fill:#c8f7c5,stroke:#2e7d32,color:#000
     classDef todo fill:#eeeeee,stroke:#999999,color:#000
-    class S1,S2,S3,S4,S5,S6 done
-    class S7,S8,S9,S10,S11,S12,S13,S14,S15,S16,S17 todo
+    class S1,S2,S3,S4,S5,S6,S7,S8,S9,S10 done
+    class S11,S12,S13,S14,S15,S16,S17 todo
 ```
 
 Green = notes complete, grey = still to do.
@@ -50,6 +50,10 @@ Green = notes complete, grey = still to do.
 | `notes/s04-option-basics-lesson-3.md` | Section 4 study notes (Lectures 19–21) |
 | `notes/s05-option-basics-lesson-4.md` | Section 5 study notes (Lectures 22–28) |
 | `notes/s06-10-minute-trading-strategy.md` | Section 6 study notes (Lectures 29–44) |
+| `notes/s07-three-most-important-questions.md` | Section 7 study notes (Lectures 45–48) |
+| `notes/s08-dma-trading-template.md` | Section 8 study notes (Lectures 49–63) |
+| `notes/s09-dma-exit-strategies.md` | Section 9 study notes (Lectures 64–69) |
+| `notes/s10-money-management-and-2-percent-rule.md` | Section 10 study notes (Lectures 70–79) |
 
 ## Progress
 
@@ -59,10 +63,10 @@ Green = notes complete, grey = still to do.
 - [x] S4 Option Basics Lesson 3 (Lectures 19–21)
 - [x] S5 Option Basics Lesson 4 (Lectures 22–28)
 - [x] S6 The 10 Minute Trading Strategy (Lectures 29–44)
-- [ ] S7 The Three Most Important Questions
-- [ ] S8 DMA Trading Template
-- [ ] S9 DMA Exit Strategies
-- [ ] S10 Successful Trade Management / Money Management Myths
+- [x] S7 The Three Most Important Questions
+- [x] S8 DMA Trading Template
+- [x] S9 DMA Exit Strategies
+- [x] S10 Successful Trade Management / Money Management Myths
 - [ ] S11 Trade School example trades
 - [ ] S12 The 5 Year Retirement Plan
 - [ ] S13 Q and A Calls and Market Updates
