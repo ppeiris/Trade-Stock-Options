@@ -1,6 +1,6 @@
 # Section 17: Option Profit Hall of Fame
 
-**Lectures 124–132** · 9 lectures · Previous: [Section 16: About Trader Travis](s16-about-trader-travis.md) · [Back to README](../README.md) · Next: MASTER-PLAYBOOK
+**Lectures 124–132** · 9 lectures · Previous: [Section 16: About Trader Travis](s16-about-trader-travis.md) · [Back to README](../README.md) · Next: [Master Playbook](../MASTER-PLAYBOOK.md)
 
 > Study summary of the lecture transcripts, interviews, and student articles. Educational notes only, not investment advice. The student results below are individual stories shared by the instructor, who adds that "this type of success is not typical" and that results vary by trader.
 
