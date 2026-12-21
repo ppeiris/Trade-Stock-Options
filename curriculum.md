@@ -213,4 +213,8 @@
 | S4 | [notes/s04-option-basics-lesson-3.md](notes/s04-option-basics-lesson-3.md) |
 | S5 | [notes/s05-option-basics-lesson-4.md](notes/s05-option-basics-lesson-4.md) |
 | S6 | [notes/s06-10-minute-trading-strategy.md](notes/s06-10-minute-trading-strategy.md) |
-| S7–S17 | In progress |
+| S7 | [notes/s07-three-most-important-questions.md](notes/s07-three-most-important-questions.md) |
+| S8 | [notes/s08-dma-trading-template.md](notes/s08-dma-trading-template.md) |
+| S9 | [notes/s09-dma-exit-strategies.md](notes/s09-dma-exit-strategies.md) |
+| S10 | [notes/s10-money-management-and-2-percent-rule.md](notes/s10-money-management-and-2-percent-rule.md) |
+| S11–S17 | In progress |
