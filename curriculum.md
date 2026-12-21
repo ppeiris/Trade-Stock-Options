@@ -207,14 +207,29 @@
 
 | Section | Notes |
 | --- | --- |
-| S1 | [notes/s01-getting-started.md](notes/s01-getting-started.md) |
-| S2 | [notes/s02-option-basics-lesson-1.md](notes/s02-option-basics-lesson-1.md) |
-| S3 | [notes/s03-option-basics-lesson-2.md](notes/s03-option-basics-lesson-2.md) |
-| S4 | [notes/s04-option-basics-lesson-3.md](notes/s04-option-basics-lesson-3.md) |
-| S5 | [notes/s05-option-basics-lesson-4.md](notes/s05-option-basics-lesson-4.md) |
-| S6 | [notes/s06-10-minute-trading-strategy.md](notes/s06-10-minute-trading-strategy.md) |
-| S7 | [notes/s07-three-most-important-questions.md](notes/s07-three-most-important-questions.md) |
-| S8 | [notes/s08-dma-trading-template.md](notes/s08-dma-trading-template.md) |
-| S9 | [notes/s09-dma-exit-strategies.md](notes/s09-dma-exit-strategies.md) |
-| S10 | [notes/s10-money-management-and-2-percent-rule.md](notes/s10-money-management-and-2-percent-rule.md) |
-| S11–S17 | In progress |
+| S1 | ✅ [notes/s01-getting-started.md](notes/s01-getting-started.md) |
+| S2 | ✅ [notes/s02-option-basics-lesson-1.md](notes/s02-option-basics-lesson-1.md) |
+| S3 | ✅ [notes/s03-option-basics-lesson-2.md](notes/s03-option-basics-lesson-2.md) |
+| S4 | ✅ [notes/s04-option-basics-lesson-3.md](notes/s04-option-basics-lesson-3.md) |
+| S5 | ✅ [notes/s05-option-basics-lesson-4.md](notes/s05-option-basics-lesson-4.md) |
+| S6 | ✅ [notes/s06-10-minute-trading-strategy.md](notes/s06-10-minute-trading-strategy.md) |
+| S7 | ✅ [notes/s07-three-most-important-questions.md](notes/s07-three-most-important-questions.md) |
+| S8 | ✅ [notes/s08-dma-trading-template.md](notes/s08-dma-trading-template.md) |
+| S9 | ✅ [notes/s09-dma-exit-strategies.md](notes/s09-dma-exit-strategies.md) |
+| S10 | ✅ [notes/s10-money-management-and-2-percent-rule.md](notes/s10-money-management-and-2-percent-rule.md) |
+| S11 | ✅ [notes/s11-trade-school-examples.md](notes/s11-trade-school-examples.md) |
+| S12 | ✅ [notes/s12-5-year-retirement-plan.md](notes/s12-5-year-retirement-plan.md) |
+| S13 | ✅ [notes/s13-qa-and-market-updates.md](notes/s13-qa-and-market-updates.md) |
+| S14 | ✅ [notes/s14-mental-mastery.md](notes/s14-mental-mastery.md) |
+| S15 | ✅ [notes/s15-course-bonuses.md](notes/s15-course-bonuses.md) |
+| S16 | ✅ [notes/s16-about-trader-travis.md](notes/s16-about-trader-travis.md) |
+| S17 | ✅ [notes/s17-hall-of-fame.md](notes/s17-hall-of-fame.md) |
+| Master Playbook | ✅ [MASTER-PLAYBOOK.md](MASTER-PLAYBOOK.md) |
+
+**Status: complete.** All 17 sections (132 lectures) have study notes, and the [master playbook](MASTER-PLAYBOOK.md) synthesizes them.
+
+## Coverage note
+
+- **Audio-only lectures:** five lectures are audio-only MP3s with no captions or transcript on Udemy, so they could not be summarized from text: **L111** (7 Mistakes Option Traders Make) and **L113** (A Holistic Approach to Trading) in Section 15, and **L125** (Jenny L), **L126** (Belema) and **L131** (Brian) in Section 17. They are listed in their section notes but their content is not covered.
+- **ETF Guide handout:** Lecture 46 refers to an "ETF Guide" handout listing seven ETFs, but that handout was not attached on Udemy, so the seven tickers are not reproduced in these notes.
+- **Master playbook:** [MASTER-PLAYBOOK.md](MASTER-PLAYBOOK.md) combines all 17 sections into one end-to-end trading reference with pre-trade and post-trade checklists.
